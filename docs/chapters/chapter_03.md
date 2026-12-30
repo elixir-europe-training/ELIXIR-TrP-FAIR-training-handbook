@@ -110,7 +110,7 @@ There are several platforms and systems out there, and we don’t have the inten
 - Google Suite is a Cloud share where people can also work collaboratively, organised in files and folders. It includes different types of documents (slides, sheets, docs). It automatically saves a history of edits for each file, versions can be named to bookmark significant stages. 
 - GitHub and GitLab are git based platforms. Git is a version control system.  The common usage of the two platforms would be to sync a local repository with a remote one, which can in turn be cloned and synced from others. Git includes merging/branching/solving conflicts solutions that facilitate collaboration. GitHub and GitLab (the web platforms) include additional features like issues and actions (not covered in detail).
 - Zenodo is a platform to upload materials of different formats and annotate them with metadata. Each upload corresponds to one version which once uploaded cannot be edited. Uploading to Zenodo allows the assignment of a DOI. 
-- Learning management systems are applications to support the learning, sometimes including assessment and other personalised features. “Moodles” (e.g. Coursera) are LMSs. Usually they have standardised metadata and self-learning features. The materials are not always downloadable.
+- Learning management systems (LMSs) are applications to support learning, sometimes including assessment and other personalised features. MOOCs (Massive Open Online Courses, e.g. Coursera) and dedicated LMS platforms (e.g. Moodle) are common examples. Usually they have standardised metadata and self-learning features. The materials are not always downloadable.
 
 !!! example "Exercise"
 
@@ -190,7 +190,6 @@ Potentially, one could compile a three dimensional table to discuss this topic, 
 | GitHub and GitLab | | | | |
 | Zenodo | YES, rich metadata and search functions | | NO, if materials are uploaded in non-editable formats | |
 | Coursera (LMSs) | | | | |
-| Google Suite | | | | |
 
 **Table 1.3 Phases x FAIR**
 
@@ -209,7 +208,7 @@ In the discussion above, you might be more interested in considering a specific 
 
 !!! example "Exercise"
 
-    Highlight the columns in tables 1.2 “Phases x Platforms” and 1.3 “FAIR x Platforms” that you consider more relevant for your specific case. Fill each column consulting all the platforms, especially those that you never used. 
+    Highlight the columns in tables 1.1 “Phases x Platforms” and 1.2 “FAIR x Platforms” that you consider more relevant for your specific case. Fill each column consulting all the platforms, especially those that you never used.
 
 !!! example "Exercise" 
 

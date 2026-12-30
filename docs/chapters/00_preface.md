@@ -34,6 +34,9 @@ The bioinformatics training community set out to address these challenges by ada
 ## Training materials - what’s in scope?
 What is a training material and what types of training materials should you consider making FAIR? A simple definition of training material is anything you would produce yourself (or reuse) as a support for your teaching activity. These can be slides, datasets, videos, software, a GitHub repo, a collection of exercises, Virtual Machines (VMs)/Containers, etc. In summary, any digital object that can be used to deliver a lesson, course, curriculum, etc. For more information, please read [Chapter 2](chapter_02.md) and [Chapter 3](chapter_03.md).
 
+!!! Note "Focus on digital and online training materials"
+    The practical recommendations in this handbook focus primarily on digital and online training materials (such as slides, datasets, notebooks, scripts, videos, and online documentation). We do not directly cover how to FAIRify non-digital or primarily in-person interactive activities—such as physical games, hands-on props, or role-playing exercises—although written facilitation guides, rules, or templates supporting those activities can still be shared as digital objects and made FAIR using the same principles.
+
 ## What’s Next?
 Read the following chapters to discover options for implementing FAIR with your training materials. Your path through this handbook needn’t be linear; jump around the chapters and dip into the ones that are most relevant to you.
 
